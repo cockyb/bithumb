@@ -1,0 +1,19 @@
+{
+  "name": "bithumb-auto-trade",
+  "version": "1.0.0",
+  "description": "빗썸 API 이벤트 자동 거래 스크립트",
+  "main": "auto-trade.js",
+  "scripts": {
+    "start": "node auto-trade.js",
+    "test": "node test-api.js"
+  },
+  "keywords": ["bithumb", "api", "trading", "automation"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.0",
+    "jsonwebtoken": "^9.0.2",
+    "uuid": "^9.0.1"
+  }
+}
